@@ -1,0 +1,40 @@
+# Core AI/ML Libraries
+langchain
+langchain-community
+langchain-openai
+langgraph
+langsmith
+
+# Data Processing & Analysis
+pandas
+numpy
+rapidfuzz
+
+
+# Web Interface
+streamlit
+
+# Visualization
+matplotlib
+plotly
+seaborn
+
+# Utilities
+python-dotenv
+pydantic
+typing-extensions
+
+# Date/Time handling
+python-dateutil
+
+# Optional: OpenAI API (if needed for LLM integration)
+openai
+
+# Development & Testing
+pytest
+pytest-cov
+black
+flake8
+
+# Logging
+loguru

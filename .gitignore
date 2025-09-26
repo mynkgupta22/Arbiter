@@ -1,0 +1,39 @@
+# Environment variables
+.env
+*.env
+.env.local
+.env.production
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Output files
+outputs/
+*.csv
+logs/
+temp/
+tmp/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Test files with sensitive data
+test_conversation_memory.py
