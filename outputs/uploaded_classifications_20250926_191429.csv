@@ -1,0 +1,31 @@
+dispute_id,predicted_category,confidence,explanation
+D001,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D002,FAILED_TRANSACTION,0.95,Failed transaction confirmed in DB with status: FAILED.
+D003,FAILED_TRANSACTION,0.95,Failed transaction confirmed in DB with status: FAILED.
+D004,FRAUD,1.0,"Potential fraud detected based on keywords like: fraud, did not make. Requires immediate investigation."
+D005,REFUND_PENDING,1.0,Customer is asking for a refund on a transaction that is already CANCELLED.
+D006,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D007,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D008,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D009,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D010,REFUND_PENDING,1.0,Customer is asking for a refund on a transaction that is already FAILED.
+D011,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D012,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D013,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D014,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D015,FAILED_TRANSACTION,0.95,Failed transaction confirmed in DB with status: FAILED.
+D016,FRAUD,1.0,"Potential fraud detected based on keywords like: not authorized, suspicious, didn't authorize. Requires immediate investigation."
+D017,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D018,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D019,FAILED_TRANSACTION,0.95,Failed transaction confirmed in DB with status: FAILED.
+D020,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D201,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D202,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D203,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D204,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D205,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D501,FRAUD,1.0,Potential fraud detected based on keywords like: fraud. Requires immediate investigation.
+D502,DUPLICATE_CHARGE,0.7,"Possible duplicate based on keywords, but fuzzy detection found no strong matches in DB."
+D503,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D504,OTHERS,0.3,Could not confidently classify dispute into standard categories.
+D505,REFUND_PENDING,0.8823529411764706,Customer is asking for a refund on a transaction that is already CANCELLED.

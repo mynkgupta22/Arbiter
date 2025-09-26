@@ -16,8 +16,8 @@ env/
 data/
 
 # Output files
-outputs/
-*.csv
+# outputs/
+# *.csv
 logs/
 temp/
 tmp/

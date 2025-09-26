@@ -1,0 +1,48 @@
+dispute_id,suggested_action,justification
+D001,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D002,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D003,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D004,MARK_FRAUD,Potential fraud reported by customer. Standard fraud investigation protocol required.
+D005,MANUAL_REVIEW,Transaction status is CANCELLED but refund appears pending. Check refund processing system.
+D006,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D007,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D008,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D009,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D010,MANUAL_REVIEW,Transaction status is FAILED but refund appears pending. Check refund processing system.
+D011,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D012,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D013,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D014,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D015,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D016,MARK_FRAUD,Potential fraud reported by customer. Standard fraud investigation protocol required.
+D017,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D018,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D019,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D020,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D101,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D102,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D103,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D104,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D201,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D202,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D203,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D204,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D205,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D301,MARK_FRAUD,Potential fraud reported by customer. Standard fraud investigation protocol required.
+D302,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D303,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D304,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D501,MARK_FRAUD,Potential fraud reported by customer. Standard fraud investigation protocol required.
+D502,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D503,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D504,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D505,MANUAL_REVIEW,Transaction status is CANCELLED but refund appears pending. Check refund processing system.
+D601,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D602,ESCALATE_TO_BANK,Transaction confirmed as FAILED in database but customer reports debit. Requires bank investigation for reversal.
+D603,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D604,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D605,MARK_FRAUD,Potential fraud reported by customer. Standard fraud investigation protocol required.
+D701,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D702,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
+D703,MANUAL_REVIEW,"Possible duplicate based on keywords, but no strong matches found in DB. Requires investigation."
+D704,MANUAL_REVIEW,Dispute does not fit standard categories. Manual review required to understand customer concern.
