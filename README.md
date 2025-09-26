@@ -28,32 +28,34 @@ ARBITER is a cutting-edge **AI-powered dispute resolution system** that combines
 ## 🖼️ Product Screenshots
 
 ### 💬 Chat Interface with Conversation Memory
-![Chat Interface](assets/Screenshot%202025-09-26%20at%207.09.02%20PM.png)
+![Chat Interface](assets/chat.png)
 *Natural language dispute resolution with context-aware conversation memory*
 
 ### 📊 Analytics Dashboard
-![Analytics Dashboard](assets/Screenshot%202025-09-26%20at%207.10.10%20PM.png)
+![Analytics Dashboard](assets/analytics.png)
 *Interactive charts and real-time metrics for dispute analysis*
 
 ### 🔍 Advanced Dispute Classification
-![Dispute Classification](assets/Screenshot%202025-09-26%20at%207.11.34%20PM.png)
+![Dispute Classification](assets/csv_analytics.png)
+![Dispute Classification](assets/csv_analytics_.png)
 *AI-powered classification with confidence scoring and explanations*
 
 ### 🔄 CSV Upload & Processing
-![CSV Processing](assets/Screenshot%202025-09-26%20at%207.11.53%20PM.png)
+![CSV Processing](assets/csv_upload.png)
 *Bulk dispute processing with automatic classification and resolution*
 
 ### 📈 Real-time Results Visualization
-![Results Visualization](assets/Screenshot%202025-09-26%20at%207.12.45%20PM.png)
+![Results Visualization](assets/dashboard.png)
 *Live charts showing classification distribution and resolution actions*
 
-### 🤖 Multi-Agent Workflow
-![Agent Workflow](assets/Screenshot%202025-09-26%20at%207.14.52%20PM.png)
-*LangGraph orchestration with intelligent routing and context management*
+### 🤖 LangSmith
+![Langsmith](assets/langsmith.png)
+**LangSmith** - Real-time monitoring and debugging for AI agents**
 
-### 📊 SQL Agent Analytics
-![SQL Analytics](assets/Screenshot%202025-09-26%20at%207.15.06%20PM.png)
-*Natural language to SQL queries with conversational follow-ups*
+
+### Audit Trail
+![Audit Trail](assets/audit_trail.png)
+**Audit Trail** - Compliance-ready logging and traceability**
 
 ---
 
